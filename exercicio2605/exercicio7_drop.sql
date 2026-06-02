@@ -1,0 +1,1 @@
+ALTER TABLE produtos DROP CONSTRAINT fk_produtos_categorias;
