@@ -1,0 +1,22 @@
+CREATE TABLE produtos (
+id_produto INT PRIMARY KEY,
+nome VARCHAR(70) NOT NULL,
+preco DECIMAL NOT NULL
+);
+
+ALTER TABLE produtos
+ADD COLUMN estoque INT;
+
+ALTER TABLE produtos
+MODIFY COLUMN preco DECIMAL(10,5) NOT NULL;
+
+ALTER TABLE produtos
+CHANGE COLUMN nome descricao VARCHAR(70) NOT NULL;
+
+ALTER TABLE produtos
+DROP COLUMN estoque;
+
+
+RENAME TABLE produtos TO itens;
+
+DROP TABLE itens;
